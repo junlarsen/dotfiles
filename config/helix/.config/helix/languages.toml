@@ -104,6 +104,7 @@ auto-format = true
 [[language]]
 name = "markdown"
 rulers = [80]
+formatter = { command = "biome", args = ["format", "--stdin-file-path=file.md", "--config-path=/home/jun/.config/helix/biome.json"] }
 
 # -----------------------------------------------------------------------------
 # Fluent

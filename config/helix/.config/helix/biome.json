@@ -1,0 +1,16 @@
+{
+  "formatter": {
+    "indentStyle": "space",
+    "indentWidth": 2
+  },
+  "markdown": {
+    "parser": {
+      "frontmatter": true,
+      "cjkFriendlyEmphasis": true
+    },
+    "formatter": {
+      "proseWrap": "always",
+      "lineWidth": 80
+    }
+  }
+}

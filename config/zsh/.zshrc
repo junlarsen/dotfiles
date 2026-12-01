@@ -48,6 +48,7 @@ alias rrr="source $HOME/.zshrc"
 alias hx="helix"
 alias hxd="helix ."
 
+alias gs="gss"
 alias tf="terraform"
 alias tg="terragrunt"
 alias dr="doppler run"
